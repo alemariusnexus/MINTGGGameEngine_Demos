@@ -112,7 +112,7 @@ void gameLoop(float dt) {
   playerGravSim.simulate(dt);
 
   // Camera should move with the player
-  game.setCameraOffset(player.getX() - 30, 0);
+  game.display().getMainViewport()->setSceneOffset(player.getX() - 30, 0);
 
   // Adjust score text
   scoreText.setText("Coins: "s + to_string(score));
